@@ -87,7 +87,5 @@ streamlit run app.py
 - **Intensité énergétique** = MWh / tonne produite
 
 ## Limites
-
-- Les données sont **fictives** (projet de démonstration).
 - Le simulateur est **indicatif** : il ne tient pas compte des coûts de mise en œuvre.
 - Les contrôles qualité sont du profilage, pas des tests de réconciliation comptable.
