@@ -1,0 +1,10 @@
+﻿CostCenter_ID,CostCenter_Name,CostCenter_Type
+CC01,Production Line 1,Production
+CC02,Production Line 2,Production
+CC03,Crushing & Grinding,Production
+CC04,Maintenance,Support
+CC05,Utilities,Support
+CC06,Quality Control,Support
+CC07,Logistics,Support
+CC08,Engineering,Support
+CC09,General Operations,Overhead
