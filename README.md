@@ -1,1 +1,0 @@
-# Finance-Analytics-platform-Snowflake-SQL-and-Streamlit-
